@@ -172,3 +172,8 @@ After testing the supplied toggle ISO and Select hide/show instructions, the own
 ## Debug-All expansion and PC handoff — October 21, 2026
 
 The existing hardware-confirmed overlay/SELECT-toggle baseline is preserved. A new [Debug-All research and PC handoff](docs/DEBUG-ALL-PC-HANDOFF-2026-10-21.md) inventories candidate config-based debug functionality and a staged verification/test plan. These additional GameCube-documented INI controls are **not yet verified on PS2**; no new runtime patch or full developer menu is claimed.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
