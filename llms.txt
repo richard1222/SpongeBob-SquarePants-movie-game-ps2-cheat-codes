@@ -1,0 +1,15 @@
+# SpongeBob SquarePants Movie Game (PS2) Cheats and Debug Research
+
+> Cheats and debug research for SLUS-209.04; stable/development v0.4 per README. Extensive dated research docs under docs/. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [docs](docs): repository path
+- [tools](tools): repository path
+- [QUICK_START.txt](QUICK_START.txt): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/SpongeBob-SquarePants-movie-game-ps2-cheat-codes): source, issues and releases
