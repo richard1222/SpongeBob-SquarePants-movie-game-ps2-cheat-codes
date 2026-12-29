@@ -177,3 +177,5 @@ The existing hardware-confirmed overlay/SELECT-toggle baseline is preserved. A n
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+Contributors: Saber (Muse) — contributor
